@@ -42,18 +42,10 @@ SRM Institute of Science and Technology
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-## 📊 GitHub Stats
-![Priyansh's GitHub stats](https://github-readme-stats.vercel.app/api?username=priyansh-j&show_icons=true&theme=radical)
-
-## 📈 Most Used Languages
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyansh-j&layout=compact&theme=radical)
 
 ## 🤝 Connect with Me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyansh-jain-91005a213/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:priyanshjain1203@gmail.com)
-
-## 💡 Fun Fact
-Always excited to collaborate on interesting projects and learn new technologies!
 
 ---
 ⭐️ From [priyansh-j](https://github.com/priyansh-j)
